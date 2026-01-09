@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.unit-converter{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(201, 225, 226);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 660px;
+    background-color: rgb(241, 241, 241);
+    border: 2px solid white;
+    overflow: hidden;
+    border-radius: 20px;
+    /* padding: 50px; */
+}
+
+
+.upper-part{
+    margin-bottom: 20px;
+    background-color: rgb(43, 107, 226);
+    width: 100%;
+    padding: 40px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.upper-part h3{
+    font-size: 28px;
+}
+
+#unit-input{
+    width: 80px;
+    height: 60px;
+    border-radius: 6px;
+    border: none;
+    font-size: 33px;
+    padding:4px ;
+    font-weight: bold;
+    text-align: center;
+    background-color: rgb(0, 83, 236);
+    overflow: hidden;
+    color: white;
+}
+
+#unit-input::-webkit-outer-spin-button,
+#unit-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#unit-input:focus-visible{
+    outline: none;
+}
+
+
+#submit-btn{
+     width: 80px;
+     height: 27px;
+     border-radius: 6px;
+     border: none;
+     font-size: 15px;
+     font-weight: 600;
+     cursor: pointer;
+     ;
+}
+
+.lower-part{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-block: 30px;
+}
+
+.unit-card{
+    background-color: white;
+    text-align: center;
+    padding:20px ;
+    border-radius: 8px;
+}
+
+.unit-card h4{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: rgb(0, 83, 236); 
+}
+
+.unit-card p{
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+}

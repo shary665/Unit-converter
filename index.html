@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="unit-converter">
+      <div class="container">
+        <div class="upper-part">
+          <h3>Metric/imperial Unit Conversion</h3>
+          <input type="number" id="unit-input" />
+          <button type="submit" id="submit-btn">Convert</button>
+        </div>
+        <div class="lower-part">
+          <div class="length unit-card">
+            <h4>Length (Meter/Feet)</h4>
+            <p class="result">
+              <span class="input-value">20</span> meters =
+              <span id="meters-in-feet">54.616</span> feet |
+              <span class="input-value">20</span> feet =
+              <span id="feet-in-meters">6.096</span> meters
+            </p>
+          </div>
+          <div class="Volume unit-card">
+            <h4>Volume (Liters/Galloms)</h4>
+             <p class="result">
+              <span class="input-value">20</span> liters =
+              <span id="liters-in-gallons">5.283</span> gallons |
+              <span class="input-value">20</span> gallons =
+              <span id="gallons-in-liters">75.708</span> liters
+            </p>
+          </div>
+          <div class="Mass unit-card">
+            <h4>Mass (Kilograms/Pounds)</h4>
+            <p class="result">
+              <span class="input-value">20</span> kilograms =
+              <span id="kilograms-in-pounds">44.092</span> pounds |
+              <span class="input-value">20</span> pounds =
+              <span id="pounds-in-kilograms">9.072</span> kilograms
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="script.js"></script>
+</html>
